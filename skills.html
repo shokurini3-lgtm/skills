@@ -1,0 +1,96 @@
+<html>
+    <head>
+        <title>navigation</title>
+    </head>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: aqua;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+        }
+        .skills {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin-top: 30px;
+        }
+        .skill {
+            background-color: white;
+            border: 2px solid #87cefa;
+            border-radius: 10px;
+            width: 250px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 2px 2px 6px black(0,0,0,0.1);
+        }
+        .skill h2 {
+            margin: 0 0 10px;
+            color: #555
+        }
+        .skill p {
+            font-size: 14px;
+            color: blue;
+        }
+        img{
+            width: 200px;
+        }
+        .topnav{
+            overflow: hidden;
+            background-color: #333;
+        }
+        .topnav a{
+            float: left;
+            color: deeppink;
+            text-align: center;
+            padding: 14px 16px;
+            text-decoration: none;
+            font-size: 17px;
+        }
+        .topnav a:hover{
+            background-color: blueviolet;
+            color: deepskyblue;
+        }
+        .topnav a.active{
+            background-color: yellowgreen;
+            color: darkcyan;
+        }
+
+
+    </style>
+    </head>
+    <body>
+        <div class="topnav">
+            <a class="" href="index.html">HOME</a>
+            <a class="" href="projects.html">PROJECTS</a>
+            <a class="active" href="skills.html">SKILLS</a>
+            <a class="" href="gallery.html">GALLERY</a>
+            <a class="" href="contactme.html">CONTACT ME</a>
+
+        </div>
+        <h1>my skills</h1>
+
+        <div class="skills">
+        <div class="skill">
+        <h2>HTML</h2>
+        <p>structure of web pages using semantic elements.</p>
+        <img src="Html.png" alt="HTML">
+        </div>
+        
+        <div class="skill">
+            <h2>CSS</h2>
+            <p>styling and layout design for beautiful websites.</p>
+            <img src="css.webp" alt="CSS">
+        </div>
+
+         <div class="skill">
+            <h2>JavaScript</h2>
+            <p>making web pages interactive and dynamic.</p>
+            <img src="js.webp" alt="JS">
+        </div>
+    </body>
+</html>
